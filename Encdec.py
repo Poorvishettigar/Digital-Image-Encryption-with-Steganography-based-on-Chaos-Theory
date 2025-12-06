@@ -565,7 +565,7 @@ def compute_and_print_metrics(cover_img, stego_img, secret_img, recovered_secret
 if __name__ == "__main__":
     passphrase = input("Enter passphrase: ").strip()
 
-    secret_img = cv2.imread('secret.png', cv2.IMREAD_COLOR)
+    secret_img = cv2.imread('fsecret.jpg', cv2.IMREAD_COLOR)
     cover_img  = cv2.imread('cover.png',  cv2.IMREAD_COLOR)
     if secret_img is None:
         raise ValueError("Secret image not found.")
