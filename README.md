@@ -111,3 +111,14 @@ secret.png
 Smaller image (for example 512 × 512)
 
 This is the image you want to hide
+
+## Image for references
+
+Encryption Quality analysis for LL and Modified HL 
+<img width="1492" height="1003" alt="LL" src="https://github.com/user-attachments/assets/3aed3fcb-229b-44de-9027-31243f42ad26" />
+
+<img width="1493" height="1005" alt="HL" src="https://github.com/user-attachments/assets/6b93d102-c9eb-4934-a893-0ebd2e914f5d" />
+##Note: Multiple times you get the analysis 
+
+Output 
+<img width="1919" height="909" alt="op" src="https://github.com/user-attachments/assets/4747efb0-c458-4a02-80ff-a9decc93255f" />
